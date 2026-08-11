@@ -138,6 +138,14 @@ I'm focused on building a strong foundation in data science while applying what 
 
 ## 📊 GitHub Stats
 
+
+┌─────────────────────────────────┐
+│       Kunal Jawalkar            │
+│                                 │
+│  ⭐ Stars       📦 Repositories│
+│  📝 Commits     🔀 PRs         │
+│                                 │
+└─────────────────────────────────┘
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=kunaljawalkar&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
@@ -162,4 +170,3 @@ I'm focused on building a strong foundation in data science while applying what 
 
 ⭐ Thanks for visiting my profile!
 
-If you send me your **degree/branch, current skills, certifications, and 2–4 actual projects**, I can make this look substantially more like a **professional Data Scientist portfolio** rather than a student template.
