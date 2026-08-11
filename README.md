@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm Kunal Jawalkar
 
-### 🎓 Student | 📊 Data Science Enthusiast | 💡 Aspiring Data Scientist
+### 🎓 | 📊 Data Science Enthusiast | 💡 Aspiring Data Scientist
 
 Welcome to my GitHub! I'm **Kunal Jawalkar**, a student at **JNTUH** with a strong interest in **Data Science, Machine Learning, and Data Analytics**.
 
@@ -12,7 +12,7 @@ I'm currently focused on strengthening my technical skills through hands-on proj
 
 ## 🚀 About Me
 
-* 🎓 Student at **Jawaharlal Nehru Technological University Hyderabad (JNTUH)**
+* 🎓 Studied at **Jawaharlal Nehru Technological University Hyderabad (JNTUH)**
 * 📊 Passionate about **Data Science & Analytics**
 * 🐍 Working with **Python** for data analysis and machine learning
 * 🗄️ Building my skills in **SQL & databases**
