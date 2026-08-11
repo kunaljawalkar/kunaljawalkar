@@ -2,7 +2,7 @@
 
 ### 🎓 | 📊 Data Science Enthusiast | 💡 Aspiring Data Scientist
 
-Welcome to my GitHub! I'm **Kunal Jawalkar**, a student at **JNTUH** with a strong interest in **Data Science, Machine Learning, and Data Analytics**.
+Welcome to my GitHub! I'm **Kunal Jawalkar**, completed studied at **JNTUH** with a strong interest in **Data Science, Machine Learning, and Data Analytics**.
 
 I enjoy working with data, uncovering meaningful patterns, building machine learning models, and turning complex datasets into clear and actionable insights.
 
