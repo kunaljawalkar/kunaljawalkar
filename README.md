@@ -138,23 +138,9 @@ I'm focused on building a strong foundation in data science while applying what 
 
 ## 📊 GitHub Stats
 
-
-┌─────────────────────────────────┐
-│       Kunal Jawalkar            │
-│                                 │
-│  ⭐ Stars       📦 Repositories│
-│  📝 Commits     🔀 PRs         │
-│                                 │
-└─────────────────────────────────┘
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kunaljawalkar&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunaljawalkar&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
+ Kunal Jawalkar   
+ ⭐ Stars       📦 Repositories 
+📝 Commits     🔀 PRs
 
 ## 📫 Connect With Me
 
