@@ -1,5 +1,7 @@
 # Hi there! 👋 I'm Kunal Jawalkar
 
+[Profile view counter on Github](https://github.com/kunaljawalkar)
+
 ### 🎓 | 📊 Data Science Enthusiast | 💡 Aspiring Data Scientist
 
 Welcome to my GitHub! I'm **Kunal Jawalkar**, completed studied at **JNTUH** with a strong interest in **Data Science, Machine Learning, and Data Analytics**.
