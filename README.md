@@ -44,6 +44,12 @@ I'm currently focused on strengthening my technical skills through hands-on proj
 
 ## 🛠️ Tech Stack
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./Skills_Animation_Dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./Skills_Animation_White.gif">
+  <img align="left" alt="GIF description" src="./Skills_Animation_White.gif">
+</picture>
+
 ### 💻 Programming & Data
 
 <p>
@@ -148,7 +154,15 @@ I'm focused on building a strong foundation in data science while applying what 
  ⭐ Stars       📦 Repositories 
 📝 Commits     🔀 PRs
 
-## 📫 Connect With Me
+
+<!--Contact Section--> 
+
+<h2 align="center">🤝 Cᴏɴɴᴇᴄᴛ Wɪᴛʜ Mᴇ 🤝 </h2>
+<div align="center">
+  
+<a href="mailto:kunalja25@gmail.com" target="_blank">
+<img src="./gmail.png" width=50 height=50 alt="kunalja25@gmail.com" style="margin-bottom: 5px;" />
+</a>
 
 <p>
   <a href="https://github.com/kunaljawalkar">
@@ -162,3 +176,7 @@ I'm focused on building a strong foundation in data science while applying what 
 
 ⭐ Thanks for visiting my profile!
 
+<!--Footer--> 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=65&section=footer"/>
+</p>
