@@ -1,6 +1,10 @@
 # Hi there! 👋 I'm Kunal Jawalkar
-
-[Profile view counter on Github](https://github.com/kunaljawalkar)
+——-
+<!--Profile Count Badge-->
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=kunaljawalkar&label=Profile%20views&color=770677&style=for-the-badge&logo=star" alt="kunaljawalkar" style="padding-right:20px;" />
+</p>
+——-
 
 ### 🎓 | 📊 Data Science Enthusiast | 💡 Aspiring Data Scientist
 
