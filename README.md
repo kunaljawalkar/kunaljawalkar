@@ -44,11 +44,14 @@ I'm currently focused on strengthening my technical skills through hands-on proj
 
 ## 🛠️ Tech Stack
 
+<h2 align="center">Tᴇᴄʜ sᴛᴀᴄᴋ & Lᴀᴛᴇsᴛ ʙʟᴏɢs</h2> 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./Skills_Animation_Dark.gif">
   <source media="(prefers-color-scheme: light)" srcset="./Skills_Animation_White.gif">
   <img align="left" alt="GIF description" src="./Skills_Animation_White.gif">
 </picture>
+<br />
+
 
 ### 💻 Programming & Data
 
@@ -163,9 +166,11 @@ I'm focused on building a strong foundation in data science while applying what 
 <a href="mailto:kunalja25@gmail.com" target="_blank">
 <img src="./gmail.png" width=50 height=50 alt="kunalja25@gmail.com" style="margin-bottom: 5px;" />
 </a>
+</div>
+<br/>
 
 <p>
-  <a href="https://github.com/kunaljawalkar">
+  <a> href="https://github.com/kunaljawalkar">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
