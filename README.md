@@ -51,6 +51,7 @@ I'm currently focused on strengthening my technical skills through hands-on proj
   <img align="left" alt="GIF description" src="./Skills_Animation_White.gif">
 </picture>
 <br />
+<img width="242" height="208" alt="image" src="https://github.com/user-attachments/assets/42d09153-8a31-4593-a245-8db344d52a66" />
 
 
 ### 💻 Programming & Data
