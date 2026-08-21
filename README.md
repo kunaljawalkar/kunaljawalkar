@@ -1,4 +1,7 @@
 # Hi there! 👋 I'm Kunal Jawalkar
+
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/55186d8d-8fe8-4659-b1c7-d11ffa6813bf" />
+
 ——-
 <!--Profile Count Badge-->
 <p align="left">
@@ -51,6 +54,7 @@ I'm currently focused on strengthening my technical skills through hands-on proj
   <img align="left" alt="GIF description" src="./Skills_Animation_White.gif">
 </picture>
 <br />
+
 <img width="242" height="208" alt="image" src="https://github.com/user-attachments/assets/42d09153-8a31-4593-a245-8db344d52a66" />
 
 
@@ -167,8 +171,7 @@ I'm focused on building a strong foundation in data science while applying what 
 <a href="mailto:kunalja25@gmail.com" target="_blank">
 <img src="./gmail.png" width=50 height=50 alt="kunalja25@gmail.com" style="margin-bottom: 5px;" />
 </a>
-</div>
-<br/>
+
 
 <p>
   <a> href="https://github.com/kunaljawalkar">
