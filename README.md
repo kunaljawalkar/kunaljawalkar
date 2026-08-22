@@ -168,7 +168,7 @@ I'm focused on building a strong foundation in data science while applying what 
 <h2 align="center">🤝 Cᴏɴɴᴇᴄᴛ Wɪᴛʜ Mᴇ 🤝 </h2>
 <div align="center">
 <p>
-  <a> href="https://github.com/kunaljawalkar">
+  <a> 
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
