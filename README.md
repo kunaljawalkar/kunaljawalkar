@@ -167,17 +167,13 @@ I'm focused on building a strong foundation in data science while applying what 
 
 <h2 align="center">🤝 Cᴏɴɴᴇᴄᴛ Wɪᴛʜ Mᴇ 🤝 </h2>
 <div align="center">
-  
-<a href="mailto:kunalja25@gmail.com" target="_blank">
-<img src="./gmail.png" width=50 height=50 alt="kunalja25@gmail.com" style="margin-bottom: 5px;" />
-</a>
-
-
 <p>
   <a> href="https://github.com/kunaljawalkar">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
+
+Contact Mail Id : kunalja25@gmail.com
 
 ---
 
