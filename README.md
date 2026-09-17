@@ -9,7 +9,7 @@
 </p>
 ——-
 
-### 🎓 | 📊 Data Science Enthusiast | 💡 Aspiring Data Scientist
+### 🎓 | 📊 Data Science Enthusiast | 💡 Aspiring Business Insights Analyst 
 
 Welcome to my GitHub! I'm **Kunal Jawalkar**, completed studied at **JNTUH** with a strong interest in **Data Science, Machine Learning, and Data Analytics**.
 
