@@ -9,9 +9,9 @@
 </p>
 ——-
 
-### 🎓 | 📊 Data Science Enthusiast | 💡 Aspiring Business Insights Analyst 
+### 🎓 | 📊 Data Engineer Enthusiast | 💡 Aspiring Business Insights Analyst 
 
-Welcome to my GitHub! I'm **Kunal Jawalkar**, completed studied at **JNTUH** with a strong interest in **Data Science, Machine Learning, and Data Analytics**.
+Welcome to my GitHub! I'm **Kunal Jawalkar**, completed studied at **JNTUH** with a strong interest in **Data Analytics, Automation with AI tools**.
 
 I enjoy working with data, uncovering meaningful patterns, building machine learning models, and turning complex datasets into clear and actionable insights.
 
@@ -22,11 +22,11 @@ I'm currently focused on strengthening my technical skills through hands-on proj
 ## 🚀 About Me
 
 * 🎓 Studied at **Jawaharlal Nehru Technological University Hyderabad (JNTUH)**
-* 📊 Passionate about **Data Science & Analytics**
+* 📊 Passionate about **Data Analytics & AI Driven**
 * 🐍 Working with **Python** for data analysis and machine learning
 * 🗄️ Building my skills in **SQL & databases**
 * 📈 Interested in **Data Visualization & Exploratory Data Analysis**
-* 🤖 Exploring **Machine Learning & Artificial Intelligence**
+* 🤖 Exploring **Data Engineer & Artificial Intelligence**
 * 💻 Building projects to develop real-world problem-solving skills
 * 🌱 Continuously learning and improving
 
@@ -58,13 +58,15 @@ I'm currently focused on strengthening my technical skills through hands-on proj
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
-### 📊 Data Science & Machine Learning
+### 📊 Data Engineer & Databricks
 
 <p>
+  <img src="https://img.shields.io/badge/Databricks-336791?style=for-the-badge&logo=Databricks&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Fabrics-3776AB?style=for-the-badge&logo=Microsoftfabrics&logoColor=white"/>
 </p>
 
 ### 📈 Visualization
@@ -137,15 +139,15 @@ I'm focused on building a strong foundation in data science while applying what 
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 2027 Goals
 
-* 🚀 Build a strong **Data Science portfolio**
+* 🚀 Build a strong **Data Engineer portfolio**
 * 📊 Complete more real-world data analysis projects
 * 🤖 Build and deploy machine learning projects
 * 🧠 Strengthen statistics and machine learning fundamentals
-* 🗄️ Improve advanced SQL skills
+* 🗄️ Improve advanced **SQL skills & Databricks** & **Fabrics**
 * 📈 Create impactful data visualizations and dashboards
-* 💼 Prepare for **Data Science / Data Analytics internships and opportunities**
+* 💼 Prepare for **Data Science / Data Engineer internships and opportunities**
 
 ---
 
