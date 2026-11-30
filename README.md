@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm Kunal Jawalkar
 
-<img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/55186d8d-8fe8-4659-b1c7-d11ffa6813bf" />
+<img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/55186d8d-8fe8-4659-b1c7-d11ffa6813bf" />
 
 ——-
 <!--Profile Count Badge-->
