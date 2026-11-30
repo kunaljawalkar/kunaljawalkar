@@ -47,19 +47,9 @@ I'm currently focused on strengthening my technical skills through hands-on proj
 
 ## 🛠️ Tech Stack
 
+<h2 align="center">Tᴇᴄʜ sᴛᴀᴄᴋ & Lᴀᴛᴇsᴛ ʙʟᴏɢs</h2>
+
 <img width="535" height="460" alt="Skills_Animation_White" src="https://github.com/user-attachments/assets/1ba497c0-3b9d-4999-80c3-4596003c6b51" />
-
-
-<h2 align="center">Tᴇᴄʜ sᴛᴀᴄᴋ & Lᴀᴛᴇsᴛ ʙʟᴏɢs</h2> 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./Skills_Animation_Dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="./Skills_Animation_White.gif">
-  <img align="left" alt="GIF description" src="./Skills_Animation_White.gif">
-</picture>
-<br />
-
-<img width="242" height="208" alt="image" src="https://github.com/user-attachments/assets/42d09153-8a31-4593-a245-8db344d52a66" />
-
 
 ### 💻 Programming & Data
 
