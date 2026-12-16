@@ -1,12 +1,12 @@
-# Hi there! 👋 I'm Kunal Jawalkar
+<h2 align="center"> # Hi there! 👋 I'm Kunal Jawalkar
 
-<img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/55186d8d-8fe8-4659-b1c7-d11ffa6813bf" />
+<h2 align="center"> <img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/55186d8d-8fe8-4659-b1c7-d11ffa6813bf" />
 
 ——-
-<!--Profile Count Badge-->
+<h2 align="center"> <!--Profile Count Badge-->
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=kunaljawalkar&label=Profile%20views&color=770677&style=for-the-badge&logo=star" alt="kunaljawalkar" style="padding-right:20px;" />
-</p>
+</p></h2>
 ——-
 
 ### 🎓 | 📊 Data Engineer Enthusiast | 💡 Aspiring Business Insights Analyst 
