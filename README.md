@@ -49,9 +49,9 @@ I'm currently focused on strengthening my technical skills through hands-on proj
 
 <h2 align="center">Tᴇᴄʜ sᴛᴀᴄᴋ & Lᴀᴛᴇsᴛ ʙʟᴏɢs</h2>
 
-<img width="535" height="460" alt="Skills_Animation_White" src="https://github.com/user-attachments/assets/1ba497c0-3b9d-4999-80c3-4596003c6b51" />
+<h2 align="center"><img width="535" height="460" alt="Skills_Animation_White" src="https://github.com/user-attachments/assets/1ba497c0-3b9d-4999-80c3-4596003c6b51" /></h2>
 
-### 💻 Programming & Data
+<h2 align="center">### 💻 Programming & Data
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -84,7 +84,7 @@ I'm currently focused on strengthening my technical skills through hands-on proj
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
 </p>
-
+</h2>
 ---
 
 ## 📂 Featured Projects
