@@ -4,9 +4,10 @@
 
 ——-
 <h2 align="center"> <!--Profile Count Badge-->
-<p align="left">
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=kunaljawalkar&label=Profile%20views&color=770677&style=for-the-badge&logo=star" alt="kunaljawalkar" style="padding-right:20px;" />
-</p></h2>
+</p>
+</h2>
 ——-
 
 ### 🎓 | 📊 Data Engineer Enthusiast | 💡 Aspiring Business Insights Analyst 
@@ -49,7 +50,7 @@ I'm currently focused on strengthening my technical skills through hands-on proj
 
 <h2 align="center">Tᴇᴄʜ sᴛᴀᴄᴋ & Lᴀᴛᴇsᴛ ʙʟᴏɢs</h2>
 
-<h2 align="center"><img width="535" height="460" alt="Skills_Animation_White" src="https://github.com/user-attachments/assets/1ba497c0-3b9d-4999-80c3-4596003c6b51" /></h2>
+<h2 align="center"><img width="435" height="360" alt="Skills_Animation_White" src="https://github.com/user-attachments/assets/1ba497c0-3b9d-4999-80c3-4596003c6b51" /></h2>
 
 <h2 align="center">  💻 Programming & Data
 
