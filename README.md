@@ -51,14 +51,14 @@ I'm currently focused on strengthening my technical skills through hands-on proj
 
 <h2 align="center"><img width="535" height="460" alt="Skills_Animation_White" src="https://github.com/user-attachments/assets/1ba497c0-3b9d-4999-80c3-4596003c6b51" /></h2>
 
-<h2 align="center">### 💻 Programming & Data
+<h2 align="center">  💻 Programming & Data
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
-### 📊 Data Engineer & Databricks
+<h2 align="center">  📊 Data Engineer & Databricks
 
 <p>
   <img src="https://img.shields.io/badge/Databricks-336791?style=for-the-badge&logo=Databricks&logoColor=white"/>
@@ -69,7 +69,7 @@ I'm currently focused on strengthening my technical skills through hands-on proj
   <img src="https://img.shields.io/badge/Fabrics-3776AB?style=for-the-badge&logo=Microsoftfabrics&logoColor=white"/>
 </p>
 
-### 📈 Visualization
+<h2 align="center">  📈 Visualization
 
 <p>
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
@@ -77,7 +77,7 @@ I'm currently focused on strengthening my technical skills through hands-on proj
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 </p>
 
-### ⚙️ Tools
+<h2 align="center">  ⚙️ Tools
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
